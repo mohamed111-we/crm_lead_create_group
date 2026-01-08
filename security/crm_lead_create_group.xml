@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="group_crm_lead_creator" model="res.groups">
+        <field name="name">CRM Lead Creator</field>
+        <field name="comment">Users in this group can create CRM leads</field>
+    </record>
+</odoo>
